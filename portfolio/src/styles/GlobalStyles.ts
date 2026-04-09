@@ -6,9 +6,13 @@ const GlobalStyles = createGlobalStyle`
     --primary-dark: #2667cc;
     --secondary: #ff006e;
     --dark: #232946;
-    --light: #fffffe;
-    --light-accent: #d1d1e9;
-    --mid: #b8c1ec;
+    --light: #f8f9fa;
+    --light-accent: #e9ecef;
+    --mid: #6c757d;
+    --card-bg: #ffffff;
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
   }
 
   * {
