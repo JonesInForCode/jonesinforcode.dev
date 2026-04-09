@@ -1,3 +1,4 @@
+import React from "react";
 // src/components/Section.tsx
 import styled from 'styled-components';
 
