@@ -145,6 +145,7 @@ const ProjectShowcase: React.FC = () => {
               title={`${project.title} preview`}
               scrolling="no"
               tabIndex={-1}
+              sandbox="allow-scripts allow-same-origin"
             />
           </PreviewWrapper>
           <ContentWrapper>
