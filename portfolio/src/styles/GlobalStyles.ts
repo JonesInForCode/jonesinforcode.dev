@@ -22,6 +22,11 @@ const GlobalStyles = createGlobalStyle`
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   }
 
+  *:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+
   body {
     background-color: var(--light);
     color: var(--dark);
